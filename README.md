@@ -5,7 +5,7 @@
 **Informatics Undergraduate • Junior Web Pentester • Applied AI & Full-Stack Builder**
 
 [![GitHub](https://img.shields.io/badge/GitHub-loeychanpy-181717?style=for-the-badge&logo=github)](https://github.com/loeychanpy)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/your-username)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/janishajaya)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2EA44F?style=for-the-badge&logo=google-chrome&logoColor=white)](https://your-portfolio-link.com)
 
 </div>
